@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Tiktok</title>
+    
+    <style>
+        .container {
+         display: grid;
+         grid-template-columns: repeat(12, 1fr);
+        grid-template-rows: repeat(8, 1fr);
+        gap: 8px;
+        max-width: 200%;
+        }
+    
+        .a {
+         grid-column: span 2 / span 2;
+         grid-row: span 8 / span 8;
+         background-color: rgb(242, 201, 151);
+         height: 100vh;
+        }
+
+        .b {
+         grid-column: span 7 / span 7;
+         grid-row: span 8 / span 8;
+         grid-column-start: 3;
+         background-color: rgb(123, 181, 181);
+         height: 200vh;
+        }
+
+        .c {
+         grid-column: span 3 / span 3;
+         grid-row: span 8 / span 8;
+         grid-column-start: 10;
+         background-color: rgb(102, 85, 119);
+         height: 100vh;
+        }
+
+        /*incorporo el mediaquerie de resolucion 1024px el nav se reduce*/
+        @media (min-width: 870px) and (max-width:1024px) {
+            .a{
+                grid-column: span 1 / span 1;
+                grid-row: span 8 / span 8;
+                background-color: rgb(242, 201, 151);
+                height: 100vh;
+            }
+            .b{
+                grid-column: span 8 / span 8;
+                grid-row: span 8 / span 8;
+                grid-column-start: 2;
+                background-color: rgb(123, 181, 181);
+                height: 200vh;
+            }
+            .c{
+                grid-column: span 3 / span 3;
+                grid-row: span 8 / span 8;
+                grid-column-start: 10;
+                background-color: rgb(102, 85, 119);
+                height: 100vh;
+            }
+        }
+        /*incorporo el mediaquerie de resolucion 869px el nav se reduce*/
+        @media (min-width: 450px) and (max-width: 869px){
+            .a{
+                grid-column: span 1 / span 1;
+                grid-row: span 8 / span 8;
+                background-color: rgb(242, 201, 151);
+                height: 100vh;
+            }
+            .b{
+                grid-column: span 10 / span 10;
+                grid-row: span 8 / span 8;
+                grid-column-start: 2;
+                background-color: rgb(123, 181, 181);
+                height: 200vh;
+            }
+            .c{
+                grid-column: span 8 / span 8;
+                grid-column-start: 12;
+                background-color: rgb(102, 85, 119);
+                height: 100vh;
+            }
+        }
+        /*incorporo el mediaquerie de resolucion 449px el nav se reduce*/
+        @media (min-width: 150px) and (max-width: 449px){
+            .a{
+                display: none;
+            }
+            .b{
+                grid-column: span 12 / span 12;
+                grid-row: span 8 / span 8;
+                grid-column-start: 2;
+                background-color: rgb(123, 181, 181);
+                height: 200vh;
+            }
+            .c{
+                display: none;
+            }
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+    <div class="a">A</div>
+    <div class="b">B</div>
+    <div class="c">C</div>
+</div>
+    
+   </div> 
+</body>
+</html>
